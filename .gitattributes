@@ -1,0 +1,3 @@
+# Los scripts y el .env se usan dentro de Linux: siempre con finales de línea LF
+*.sh text eol=lf
+.env* text eol=lf
